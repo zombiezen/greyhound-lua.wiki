@@ -10,6 +10,7 @@ The wiki is a collection of up-to-date documentation about Greyhound Lua and its
 
 == Getting Started ==
 
+* [[http://bitbucket.org/zombiezen/greyhoundlua|Overview]]
 * [[Installation]]
 
 === Tutorials ===
