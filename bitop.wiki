@@ -1,0 +1,5 @@
+= bitop =
+
+bitop is a Lua library that can do bitwise arithmetic on numbers (e.g. AND, OR, NOT, shifting, etc).  bitop is included with Greyhound Lua under an MIT License.
+
+Homepage: http://bitop.luajit.org/
