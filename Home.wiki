@@ -8,6 +8,10 @@ Greyhound Lua is in no way endorsed or sponsored by US FIRST.
 
 The wiki is a collection of up-to-date documentation about Greyhound Lua and its usage.  Check back here for documentation, tutorials, and how-tos.
 
-== Tutorials ==
+== Getting Started ==
+
+* [[Installation]]
+
+=== Tutorials ===
 
 <<toc Tutorials/ 1>>
