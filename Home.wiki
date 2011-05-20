@@ -10,4 +10,4 @@ The wiki is a collection of up-to-date documentation about Greyhound Lua and its
 
 === Tutorials ===
 
-None yet...
+<<toc Tutorials/ 1>>
