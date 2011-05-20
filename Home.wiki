@@ -1,35 +1,13 @@
-== Welcome ==
+== Welcome to Greyhound Lua! ==
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+Greyhound Lua is a distribution of [[http://www.lua.org/|Lua]] intended to be used for the [[http://www.usfirst.org/|FIRST Robotics Competition]].  Teams can use this to write their robot code in Lua, a simple, lightweight programming language.
 
-=== Wiki features ===
+Greyhound Lua is in no way endorsed or sponsored by US FIRST.
 
-This wiki uses the [[http://www.wikicreole.org/|Creole]] syntax, and is fully compatible with the 1.0 specification.
+=== About this Wiki ===
 
-The wiki itself is actually a hg repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+The wiki is a collection of up-to-date documentation about Greyhound Lua and its usage.  Check back here for documentation, tutorials, and how-tos.
 
-Go ahead and try:
+=== Tutorials ===
 
-{{{
-$ hg clone http://bitbucket.org/zombiezen/greyhoundlua/wiki
-}}}
-
-Wiki pages are normal files, with the .wiki extension. You can edit them locally, as well as creating new ones.
-
-=== Syntax highlighting ===
-
-You can also highlight snippets of text, we use the excellent [[http://www.pygments.org/|Pygments]] library.
-
-Here's an example of some Python code:
-
-{{{
-#!python
-
-def wiki_rocks(text):
-	formatter = lambda t: "funky"+t
-	return formatter(text)
-}}}
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [[http://pygments.org/docs/lexers/|the vast library of Pygment lexers]], we accept the 'short name' or the 'mimetype' of anything in there.
-
-Have fun!
+None yet...
