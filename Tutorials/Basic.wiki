@@ -1,12 +1,12 @@
-== Basic Tutorial ==
+= Basic Tutorial =
 
 <<toc>>
 
-=== Getting Greyhound Lua ===
+== Getting Greyhound Lua ==
 
 TODO
 
-=== Writing your first program ===
+== Writing your first program ==
 
 Open up your favorite editor, and type:
 
@@ -68,7 +68,7 @@ function disabled()
 end
 }}}
 
-=== Downloading to the robot ===
+== Downloading to the robot ==
 
 You download your code to the robot using an FTP client (like [[http://cyberduck.ch/|Cyberduck]]).  Your computer's IP address must be statically set to ##10.XX.YY.6##, where ##XXYY## is your team number.  Inside the FTP program, connect to ##ftp://10.XX.YY.2/##, again, substituting ##XXYY## for your team number.
 
@@ -77,6 +77,6 @@ into it, along with your new ##robot.lua## file.
 
 Power cycle, and you are running Lua!
 
-=== Further Reading ===
+== Further Reading ==
 
 For more examples, see the <<file samples/>> directory.
