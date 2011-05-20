@@ -1,13 +1,13 @@
-== Welcome to Greyhound Lua! ==
+= Welcome to Greyhound Lua! =
 
 Greyhound Lua is a distribution of [[http://www.lua.org/|Lua]] intended to be used for the [[http://www.usfirst.org/|FIRST Robotics Competition]].  Teams can use this to write their robot code in Lua, a simple, lightweight programming language.
 
 Greyhound Lua is in no way endorsed or sponsored by US FIRST.
 
-=== About this Wiki ===
+== About this Wiki ==
 
 The wiki is a collection of up-to-date documentation about Greyhound Lua and its usage.  Check back here for documentation, tutorials, and how-tos.
 
-=== Tutorials ===
+== Tutorials ==
 
 <<toc Tutorials/ 1>>
