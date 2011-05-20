@@ -4,6 +4,14 @@ Greyhound Lua is a distribution of [[http://www.lua.org/|Lua]] intended to be us
 
 Greyhound Lua is in no way endorsed or sponsored by US FIRST.
 
+== Features ==
+
+* [[http://www.lua.org/|Lua]] is simple to learn and easy to maintain.
+* Greyhound Lua lets you reload code without restarting.
+* Greyhound Lua provides access to the WPILib.
+* You don't need to use WindRiver once the base code is installed.
+* Inclusion of the [[bitop]] library.
+
 == About this Wiki ==
 
 The wiki is a collection of up-to-date documentation about Greyhound Lua and its usage.  Check back here for documentation, tutorials, and how-tos.
