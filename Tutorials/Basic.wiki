@@ -1,10 +1,8 @@
 = Basic Tutorial =
 
+If you haven't done so already, please see the [[Installation]] instructions.
+
 <<toc>>
-
-== Getting Greyhound Lua ==
-
-TODO
 
 == Writing your first program ==
 
